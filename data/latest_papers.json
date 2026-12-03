@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-03",
   "pptx_path": "output/Monthly_Report.pptx",
-  "total_pubmed_count": 19153,
+  "total_pubmed_count": 19155,
   "official_stats": {
     "2011": 542,
     "2012": 517,
@@ -397125,6 +397125,28 @@
       "url": "https://doi.org/10.21203/rs.3.rs-11715570/v1",
       "summary_jp": "<title>Abstract</title>  <p>Polypropylene (PP) is widely used in engineering and commodity applications, but its intrinsic flammability, severe melt dripping and intense heat/smoke release greatly restrict its fire-safe utilization. Herein, a supramolecularly engineered intumescent flame-retardant system was constructed by coating ammonium polyphosphate (APP) with melamine phytate through the self-assembly of phytic acid and melamine, followed by synergistic combination with a triazine-based char-forming agent and attapulgite. The resulting melamine-phytate-modified APP (PM@APP) preserved the crystalline structure of APP while introducing abundant phosphorus- and nitrogen-containing functionalities, which promoted catalytic charring during thermal decomposition. Compared with neat PP, the PP composite containing 20 wt% PM@APP, 5 wt% char-forming agent and 2 wt% attapulgite exhibited markedly enhanced fire safety, achieving a limiting oxygen index of 35.8% and a UL-94 V-0 rating. Cone calorimetry further demonstrated that the peak heat release rate decreased from 1347.8 to 114.4 kW m⁻², corresponding to a reduction of approximately 92.0%. Meanwhile, the total heat release, peak smoke production rate, CO production and CO₂ production were all significantly suppressed. The improved flame retardancy was mainly attributed to the synergistic condensed-phase action of PM@APP and attapulgite: phosphoric acid derivatives catalyzed dehydration and carbonization of the PP matrix, while the rod-like attapulgite reinforced the intumescent char framework, producing a more compact, continuous and thermally stable protective barrier. This work provides an efficient strategy for designing halogen-free PP composites with integrated flame retardancy, smoke suppression and acceptable mechanical performance.</p>",
       "jp_title": "Enhanced fire safety of polypropylene enabled by melamine-phytate modified ammonium polyphosphate and attapulgite"
+    },
+    {
+      "id": "43130441",
+      "title": "Arbuscular mycorrhizal regulation of phosphorus and nitrogen acquisition in woody plants: molecular mechanisms and ecosystem implications.",
+      "abstract": "Arbuscular mycorrhizal (AM) symbiosis is an ancient and widespread association between plants and fungi of the subphylum Glomeromycotina. In woody plants, this symbiosis can infifluence phosphorus (",
+      "tags": [],
+      "date": "2026",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130441/",
+      "summary_jp": "Arbuscular mycorrhizal (AM) symbiosis is an ancient and widespread association between plants and fungi of the subphylum Glomeromycotina. In woody plants, this symbiosis can infifluence phosphorus (",
+      "jp_title": "Arbuscular mycorrhizal regulation of phosphorus and nitrogen acquisition in woody plants: molecular mechanisms and ecosystem implications."
+    },
+    {
+      "id": "43125843",
+      "title": "Localized magnetothermal microenvironments enable low-carbon nitrification under cold stress: temperature-dependent reversal of carrier-biofilm performance.",
+      "abstract": "Carrier-integrated magnetothermal heating (MTH) was tested in zeolite and ceramsite biofilters cooled from 20 to 10 °C. Benefits were negligible at 20 °C. The carrier advantage reversed with temperature without appreciable bulk-liquid warming. Under moderate cold stress (16 °C), ammonium nitrogen (NH₄⁺-N) removal increased by 16.4% in zeolite but decreased by 7.5% in ceramsite relative to corresponding non-MTH controls. Zeolite exhibited 21.9-23.2% higher amoABC transcript abundance, alongside stronger transcriptional representation of carbon-fixation and phosphorus-acquisition genes, while greater nitrifier enrichment in ceramsite did not translate into improved removal. Under severe cold stress (10 °C), relative removal improvements reached 9.0% and 23.4% in zeolite and ceramsite, respectively, after prolonged acclimation. Ceramsite exhibited steeper simulated radial temperature gradients and enrichment of genes for ammonia oxidation, carbon-skeleton conservation, and polyphosphate turnover. Reverse-transcription quantitative PCR (RT-qPCR) confirmed increased amoA and nxrB transcription in ceramsite. Transcriptomic enrichment analysis further implicated respiratory, electron-transfer, and transport functions in the severe-cold response. Modeled iron-core and coil losses were 0.0161 kWh m⁻³ of treated water, corresponding to electricity-related carbon emissions of approximately 0.0090 kg CO₂-eq m⁻³. This was 67.1% and 80.8% lower than literature-based estimates of incremental energy for increased aeration and sludge recirculation, respectively. Generally, MTH-induced temperature-guided carrier selection was supported, and the component-level energy-saving potential is encouraging, pending full-system electricity validation.",
+      "tags": [],
+      "date": "2026",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125843/",
+      "summary_jp": "Carrier-integrated magnetothermal heating (MTH) was tested in zeolite and ceramsite biofilters cooled from 20 to 10 °C. Benefits were negligible at 20 °C. The carrier advantage reversed with temperature without appreciable bulk-liquid warming. Under moderate cold stress (16 °C), ammonium nitrogen (NH₄⁺-N) removal increased by 16.4% in zeolite but decreased by 7.5% in ceramsite relative to corresponding non-MTH controls. Zeolite exhibited 21.9-23.2% higher amoABC transcript abundance, alongside stronger transcriptional representation of carbon-fixation and phosphorus-acquisition genes, while greater nitrifier enrichment in ceramsite did not translate into improved removal. Under severe cold stress (10 °C), relative removal improvements reached 9.0% and 23.4% in zeolite and ceramsite, respectively, after prolonged acclimation. Ceramsite exhibited steeper simulated radial temperature gradients and enrichment of genes for ammonia oxidation, carbon-skeleton conservation, and polyphosphate turnover. Reverse-transcription quantitative PCR (RT-qPCR) confirmed increased amoA and nxrB transcription in ceramsite. Transcriptomic enrichment analysis further implicated respiratory, electron-transfer, and transport functions in the severe-cold response. Modeled iron-core and coil losses were 0.0161 kWh m⁻³ of treated water, corresponding to electricity-related carbon emissions of approximately 0.0090 kg CO₂-eq m⁻³. This was 67.1% and 80.8% lower than literature-based estimates of incremental energy for increased aeration and sludge recirculation, respectively. Generally, MTH-induced temperature-guided carrier selection was supported, and the component-level energy-saving potential is encouraging, pending full-system electricity validation.",
+      "jp_title": "Localized magnetothermal microenvironments enable low-carbon nitrification under cold stress: temperature-dependent reversal of carrier-biofilm performance."
     }
   ],
   "last_accuracy_boost": "2026-10-25 05:10:33",

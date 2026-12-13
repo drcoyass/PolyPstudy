@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "pptx_path": "output/Monthly_Report.pptx",
-  "total_pubmed_count": 19165,
+  "total_pubmed_count": 19166,
   "official_stats": {
     "2011": 542,
     "2012": 517,
@@ -397292,6 +397292,28 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43056822/",
       "summary_jp": "This study investigated the feasibility of replacing sodium tripolyphosphate (STPP) with defatted peanut powder (DPP) in emulsified pork batters to develop phosphate-free formulations with improved functionality. DPP (0-8 g/100 g) reduced cooking loss and improved emulsion stability and texture in a dose-dependent manner. At 8 g/100 g, cooking loss decreased to 8.38%, lower than that of the 0.3% STPP group, while textural properties remained comparable. Low-field NMR indicated increased bound water, and rheological analysis showed enhanced gel strength and structure. Microstructural observations revealed more uniform fat droplets and a denser protein matrix. Flavor analysis indicated that increasing DPP concentration gradually enhanced the aroma characteristics of pork batter. Sensory evaluation further showed that the 8 g DPP group had comparable or higher scores for most sensory attributes than the STPP group. These findings suggested that DPP has potential as a phosphate alternative to STPP in emulsified meat products.",
       "jp_title": "Evaluation of defatted peanut powder as substitute of sodium tripolyphosphate for formulating phosphate free emulsified pork batter."
+    },
+    {
+      "id": "43177463",
+      "title": "Integrative Transcriptomic and Widely Targeted Metabolomic Analysis of Drought Responses and Candidate Genes in Potato Cultivar 'Shepody'.",
+      "abstract": "Potato is the fourth most important food crop worldwide. It serves as food, vegetable, and industrial raw material, and plays a vital role in food security and agricultural industrial structure optimization. Ongoing global climate change has increased the frequency of regional drought events, which represent a major abiotic constraint limiting stable potato yield improvement. This study used the processing potato cultivar 'Shepody' as the plant material and established three treatments: well-watered control (CK), moderate drought (T1), and severe drought (T2), with three biological replicates per treatment. We integrated transcriptomics and widely targeted metabolomics to characterize potato responses to gradient drought stress and constructed gene-metabolite correlation networks. Four candidate drought-responsive genes were screened: ",
+      "tags": [],
+      "date": "2026",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43177463/",
+      "summary_jp": "Potato is the fourth most important food crop worldwide. It serves as food, vegetable, and industrial raw material, and plays a vital role in food security and agricultural industrial structure optimization. Ongoing global climate change has increased the frequency of regional drought events, which represent a major abiotic constraint limiting stable potato yield improvement. This study used the processing potato cultivar 'Shepody' as the plant material and established three treatments: well-watered control (CK), moderate drought (T1), and severe drought (T2), with three biological replicates per treatment. We integrated transcriptomics and widely targeted metabolomics to characterize potato responses to gradient drought stress and constructed gene-metabolite correlation networks. Four candidate drought-responsive genes were screened: ",
+      "jp_title": "Integrative Transcriptomic and Widely Targeted Metabolomic Analysis of Drought Responses and Candidate Genes in Potato Cultivar 'Shepody'."
+    },
+    {
+      "id": "PMC13859469",
+      "title": "The Metabolic and Physiological Costs of Cephalosporin C Hyperproduction: Trade-Offs Within the Acremonium chrysogenum Cell Factory",
+      "abstract": "",
+      "tags": [],
+      "date": "2026",
+      "source": "PMC",
+      "url": "https://europepmc.org/article/PMC/PMC13859469",
+      "summary_jp": "",
+      "jp_title": "The Metabolic and Physiological Costs of Cephalosporin C Hyperproduction: Trade-Offs Within the Acremonium chrysogenum Cell Factory"
     }
   ],
   "last_accuracy_boost": "2026-10-25 05:10:33",

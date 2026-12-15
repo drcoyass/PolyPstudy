@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-15",
   "pptx_path": "output/Monthly_Report.pptx",
-  "total_pubmed_count": 19166,
+  "total_pubmed_count": 19168,
   "official_stats": {
     "2011": 542,
     "2012": 517,
@@ -397314,6 +397314,28 @@
       "url": "https://europepmc.org/article/PMC/PMC13859469",
       "summary_jp": "",
       "jp_title": "The Metabolic and Physiological Costs of Cephalosporin C Hyperproduction: Trade-Offs Within the Acremonium chrysogenum Cell Factory"
+    },
+    {
+      "id": "43182133",
+      "title": "Computationally Assisted Engineering of the GS Domain to Eliminate the Catalytic Bottleneck in Bifunctional Glutathione Synthetase.",
+      "abstract": "Bifunctional glutathione synthetase (GshF) comprises two distinct catalytic domains that sequentially drive glutathione biosynthesis. However, its practical application may be constrained by a kinetic bottleneck associated with the C-terminal glutathione synthetase (GS) domain. To address this bottleneck, we targeted the GS domain of StGshF from Streptococcus thermophilus and employed a combined strategy of HotSpot-guided residue selection and FRISM-based mutagenesis library trimming. After iterative combinatorial mutagenesis, the optimal variant StGshF",
+      "tags": [],
+      "date": "2026",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182133/",
+      "summary_jp": "Bifunctional glutathione synthetase (GshF) comprises two distinct catalytic domains that sequentially drive glutathione biosynthesis. However, its practical application may be constrained by a kinetic bottleneck associated with the C-terminal glutathione synthetase (GS) domain. To address this bottleneck, we targeted the GS domain of StGshF from Streptococcus thermophilus and employed a combined strategy of HotSpot-guided residue selection and FRISM-based mutagenesis library trimming. After iterative combinatorial mutagenesis, the optimal variant StGshF",
+      "jp_title": "Computationally Assisted Engineering of the GS Domain to Eliminate the Catalytic Bottleneck in Bifunctional Glutathione Synthetase."
+    },
+    {
+      "id": "42987744",
+      "title": "Multicentre study of activity quantification methods for 99m-Tc-pyrophosphate SPECT/CT in cardiac amyloidosis.",
+      "abstract": "99mTc-PYP SPECT/CT imaging is used for diagnosis of transthyretin cardiac amyloidosis (ATTR-CA). The calculation of quantitative metrics allows assessment of the myocardial amyloid burden and supports therapy response evaluations. This study explores the implementation of reliable metrics and the validation of activity quantification methods in a multicentre study. As part of the IAEA Transthyretin Amyloid Cardiomyopathy (iTAC) project, a multicentre phantom study was conducted at 10 institutions using 12 hybrid SPECT/CT systems. Standardized acquisitions consistent with clinical protocols were used to compute the activity calibration factors (ACF). Absolute activity verifications were based on cardiac insert measurements with known activity distributions. Multiple reconstruction/quantification approaches (RecMethod) were evaluated, including the institution method (SiteProc) and four alternative ones; results of the computed activity were compared with the true activity meter measurements. Accuracy was assessed using RecMethod-to-True activity ratios, summarized by median, interquartile range (IQR) and coefficient of variation (CV). Most institution ACF values (ACF The evaluated quantification methods demonstrated good median accuracy across institutions providing reliable activity estimates, essential for a robust implementation of quantitative metrics for ATTR-CA. The obtained inter-site variability indicates that precision remains a challenge at the multicentre quantitative imaging studies.",
+      "tags": [],
+      "date": "2026",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42987744/",
+      "summary_jp": "99mTc-PYP SPECT/CT imaging is used for diagnosis of transthyretin cardiac amyloidosis (ATTR-CA). The calculation of quantitative metrics allows assessment of the myocardial amyloid burden and supports therapy response evaluations. This study explores the implementation of reliable metrics and the validation of activity quantification methods in a multicentre study. As part of the IAEA Transthyretin Amyloid Cardiomyopathy (iTAC) project, a multicentre phantom study was conducted at 10 institutions using 12 hybrid SPECT/CT systems. Standardized acquisitions consistent with clinical protocols were used to compute the activity calibration factors (ACF). Absolute activity verifications were based on cardiac insert measurements with known activity distributions. Multiple reconstruction/quantification approaches (RecMethod) were evaluated, including the institution method (SiteProc) and four alternative ones; results of the computed activity were compared with the true activity meter measurements. Accuracy was assessed using RecMethod-to-True activity ratios, summarized by median, interquartile range (IQR) and coefficient of variation (CV). Most institution ACF values (ACF The evaluated quantification methods demonstrated good median accuracy across institutions providing reliable activity estimates, essential for a robust implementation of quantitative metrics for ATTR-CA. The obtained inter-site variability indicates that precision remains a challenge at the multicentre quantitative imaging studies.",
+      "jp_title": "Multicentre study of activity quantification methods for 99m-Tc-pyrophosphate SPECT/CT in cardiac amyloidosis."
     }
   ],
   "last_accuracy_boost": "2026-10-25 05:10:33",

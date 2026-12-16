@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-16",
   "pptx_path": "output/Monthly_Report.pptx",
-  "total_pubmed_count": 19168,
+  "total_pubmed_count": 19171,
   "official_stats": {
     "2011": 542,
     "2012": 517,
@@ -397347,6 +397347,39 @@
       "url": "https://doi.org/10.64898/2026.12.13.773699",
       "summary_jp": "Despite antibiotics, surgery and other methods of source control, lethal intra-abdominal sepsis persists and is most often a result of a visceral perforation complicated by the spillage of both virulent and resistant pathogens and normal intestinal microbiota into the otherwise sterile peritoneum. We modeled this problem in a clinically meaningful way and demonstrated that use of the appropriate antibiotics combined with source control surgery (i.e., laparotomy and peritoneal irrigation with normal saline) can prevent mortality in mice when the standard irrigation solution (normal saline) contains two ultra-short polyphosphate (polyPs) polymers (triphosphate- a 3-mer and hexametaphosphate- a 6-mer). Potential mechanisms of this response involve a direct effect of the polyPs to suppress bacterial virulence without affecting their growth, to improve local immune function as judged by peritoneal macrophage microbiocidal and phagocytic function and to enhance the efficacy of the antibiotics used to initially and subsequently treat the infection.",
       "jp_title": "Ultra-short-chain polyphosphate irrigation modulates host-pathogen interactions and improves survival in lethal intra-abdominal sepsis"
+    },
+    {
+      "id": "43196925",
+      "title": "Dual-phase phosphorus dynamics in ",
+      "abstract": "Microalgae, particularly ",
+      "tags": [],
+      "date": "2026",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196925/",
+      "summary_jp": "Microalgae, particularly ",
+      "jp_title": "Dual-phase phosphorus dynamics in "
+    },
+    {
+      "id": "43196908",
+      "title": "Modeling wastewater treatment by mobile biofilm and activated sludge processes configured for biological nutrient removal at 10 and 20 °C.",
+      "abstract": "Hybrid biological wastewater treatment (WWT) processes contain biofilms and suspended biomass. Biofilms and carriers are retained by physical selectors, while suspended biomass is managed by its controlled withdrawal and recirculation. Compared with activated sludge (AS) processes, hybrid biological WWT processes require a smaller physical footprint and, in the case of mobile organic biofilms (MOBs), accumulate biomass with exceptional settling characteristics. This article presents a model-based comparison of MOB and AS processes for BOD",
+      "tags": [],
+      "date": "2026",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196908/",
+      "summary_jp": "Hybrid biological wastewater treatment (WWT) processes contain biofilms and suspended biomass. Biofilms and carriers are retained by physical selectors, while suspended biomass is managed by its controlled withdrawal and recirculation. Compared with activated sludge (AS) processes, hybrid biological WWT processes require a smaller physical footprint and, in the case of mobile organic biofilms (MOBs), accumulate biomass with exceptional settling characteristics. This article presents a model-based comparison of MOB and AS processes for BOD",
+      "jp_title": "Modeling wastewater treatment by mobile biofilm and activated sludge processes configured for biological nutrient removal at 10 and 20 °C."
+    },
+    {
+      "id": "43194747",
+      "title": "Inside Job: Synthetic Exocytosis Driven by In Situ Coacervation in Polymersome Artificial Cells.",
+      "abstract": "Synthetic cells can be engineered to synthesize macromolecular products; however, to date, they lack mechanisms for their controlled export. Whether phase separation alone can drive macromolecular transit across a compartment boundary, without the membrane-fusion machinery that biological secretion requires, remains untested. Here, we report the spontaneous export of a macromolecule synthesized in situ within a polymeric artificial cell, without detectable membrane disruption. Export is triggered by SHMP addition, which shifts the cargo's phase state from soluble to condensed. Within polymersome compartments the synthesized polycation accumulated at the membrane in a frustrated-wetting-like configuration; polyanion-induced coacervation was followed by externalization of the resulting condensates while overall vesicle morphology was preserved. The externalized condensates showed no optically resolvable membrane-derived envelope, consistent with the release of a dense polymer-rich phase rather than membrane-wrapped daughter compartments. Time-resolved imaging revealed localized changes in membrane contour and curvature during condensate transit, followed by partial geometric recovery, with small residual deviations from the pre-transit configuration. Subsequent alkaline phosphatase treatment induced progressive shrinkage of the externalized condensates, consistent with enzymatic destabilization of the polyphosphate-containing condensed phase. The condensate externalization pathway - from intravesicular accumulation through membrane-associated intermediates to external release - was reconstructed from sequential imaging of discrete stages; the proposed transmembrane transit mechanism integrates these observations within an elastocapillary framework that yields experimentally testable predictions.",
+      "tags": [],
+      "date": "2026",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194747/",
+      "summary_jp": "Synthetic cells can be engineered to synthesize macromolecular products; however, to date, they lack mechanisms for their controlled export. Whether phase separation alone can drive macromolecular transit across a compartment boundary, without the membrane-fusion machinery that biological secretion requires, remains untested. Here, we report the spontaneous export of a macromolecule synthesized in situ within a polymeric artificial cell, without detectable membrane disruption. Export is triggered by SHMP addition, which shifts the cargo's phase state from soluble to condensed. Within polymersome compartments the synthesized polycation accumulated at the membrane in a frustrated-wetting-like configuration; polyanion-induced coacervation was followed by externalization of the resulting condensates while overall vesicle morphology was preserved. The externalized condensates showed no optically resolvable membrane-derived envelope, consistent with the release of a dense polymer-rich phase rather than membrane-wrapped daughter compartments. Time-resolved imaging revealed localized changes in membrane contour and curvature during condensate transit, followed by partial geometric recovery, with small residual deviations from the pre-transit configuration. Subsequent alkaline phosphatase treatment induced progressive shrinkage of the externalized condensates, consistent with enzymatic destabilization of the polyphosphate-containing condensed phase. The condensate externalization pathway - from intravesicular accumulation through membrane-associated intermediates to external release - was reconstructed from sequential imaging of discrete stages; the proposed transmembrane transit mechanism integrates these observations within an elastocapillary framework that yields experimentally testable predictions.",
+      "jp_title": "Inside Job: Synthetic Exocytosis Driven by In Situ Coacervation in Polymersome Artificial Cells."
     }
   ],
   "last_accuracy_boost": "2026-10-25 05:10:33",

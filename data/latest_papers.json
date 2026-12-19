@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18",
+  "generated_at": "2026-12-19",
   "pptx_path": "output/Monthly_Report.pptx",
-  "total_pubmed_count": 19177,
+  "total_pubmed_count": 19178,
   "official_stats": {
     "2011": 542,
     "2012": 517,
@@ -397446,6 +397446,17 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42572203/",
       "summary_jp": "This study evaluated the efficacy and safety of a 5% diquafosol formulation (TJO-083) in a phase 1/2 trial. In phase 1, eight patients with dry eye disease (DED) received 5% diquafosol or vehicle for 7 days (a single dose on day 1, followed by three times daily from day 3 to day 7). Adverse effects were assessed at day 2 and day 8. In phase 2, patients with DED were recruited from three referral hospitals and randomized (1:1:1) to receive 3% diquafosol (Diquas-S [DQS], six times daily), 5% diquafosol (TJO-083, three times daily), or placebo (vehicle for TJO-083, six times daily) for 12 weeks. Efficacy evaluation included Schirmer score, tear breakup time, corneal fluorescein score (CFS), and Ocular Surface Disease Index (OSDI) score. Since significant adverse effects were not observed in phase 1, the phase 2a study was proceeded sequentially. In phase 2, all groups showed improved DED parameters at 12 weeks from baseline. At 4 weeks, primary end point, CFS reduction was -1.63 ± 1.97 in vehicle, -2.70 ± 1.56 in DQS, and -2.65 ± 1.33 in TJO-083 (between vehicle and TJO-083, p = 0.0195; between DQS and TJO-083, p = 0.9645). At 12 weeks, OSDI score reduction was -22.87 ± 20.12 with DQS (p < 0.0001 from baseline) and -20.53±24.71 with TJO-083 (p < 0.0001 from baseline; between DQS and TJO-083, p = 0.6864). Additionally, no significant adverse effects were found in the study period. TJO-083 and DQS could improve DED outcomes and found no significant differences at each time point, including adverse effects. Therefore, TJO-083 may offer use more conveniently by reduced dosing frequency.",
       "jp_title": "A Phase 1/2 Study of TJO-083: A 5% Diquafosol Ophthalmic Formulation for the Treatment of Dry Eye Disease."
+    },
+    {
+      "id": "43211952",
+      "title": "Cellulose-network modification and MOF-containing filler assembly for thermal buffering and residue formation in aerogels.",
+      "abstract": "Cellulose aerogels provide a porous biopolymer framework for investigating how surface modification and functional fillers affect thermal response. Here, acid-hydrolyzed cellulose was assembled with a filler containing amine-functionalized UiO-66, chlorinated paraffin, amino-functionalized carbon nanotubes and an ammonium polyphosphate/aluminum hydroxide hybrid. Methyltrimethoxysilane and epichlorohydrin were used to modify the cellulose network. The resulting WPMCA exhibited an apparent endothermic enthalpy of 192.53 J/g near 152 °C and an equivalent thermal conductivity of 0.03-0.13 W/(m K) under 4-6 V heating. Its water contact angle was 146.24° at 16 s, corresponding to 97.8% of the value at 1 s. Relative to CA, WPMCA showed a lower reported maximum mass-loss rate and a higher residual mass. Microscopy, elemental mapping and Raman spectroscopy characterized the resulting residues, without establishing a continuous protective layer. Microstructure-based thermal calculations predicted delayed heat penetration under the specified model assumptions. WPMCA had a lower peak heat-release rate than PMCA but higher peak and total heat release than CA. The study identifies formulation-level relationships among cellulose-network modification, short-time wetting, apparent heat absorption and combustion behavior; reversible heat storage and practical durability remain unverified.",
+      "tags": [],
+      "date": "2026",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211952/",
+      "summary_jp": "Cellulose aerogels provide a porous biopolymer framework for investigating how surface modification and functional fillers affect thermal response. Here, acid-hydrolyzed cellulose was assembled with a filler containing amine-functionalized UiO-66, chlorinated paraffin, amino-functionalized carbon nanotubes and an ammonium polyphosphate/aluminum hydroxide hybrid. Methyltrimethoxysilane and epichlorohydrin were used to modify the cellulose network. The resulting WPMCA exhibited an apparent endothermic enthalpy of 192.53 J/g near 152 °C and an equivalent thermal conductivity of 0.03-0.13 W/(m K) under 4-6 V heating. Its water contact angle was 146.24° at 16 s, corresponding to 97.8% of the value at 1 s. Relative to CA, WPMCA showed a lower reported maximum mass-loss rate and a higher residual mass. Microscopy, elemental mapping and Raman spectroscopy characterized the resulting residues, without establishing a continuous protective layer. Microstructure-based thermal calculations predicted delayed heat penetration under the specified model assumptions. WPMCA had a lower peak heat-release rate than PMCA but higher peak and total heat release than CA. The study identifies formulation-level relationships among cellulose-network modification, short-time wetting, apparent heat absorption and combustion behavior; reversible heat storage and practical durability remain unverified.",
+      "jp_title": "Cellulose-network modification and MOF-containing filler assembly for thermal buffering and residue formation in aerogels."
     }
   ],
   "last_accuracy_boost": "2026-10-25 05:10:33",

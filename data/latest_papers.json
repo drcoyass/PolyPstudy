@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-20",
   "pptx_path": "output/Monthly_Report.pptx",
-  "total_pubmed_count": 19178,
+  "total_pubmed_count": 19181,
   "official_stats": {
     "2011": 542,
     "2012": 517,
@@ -397457,6 +397457,63 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43211952/",
       "summary_jp": "Cellulose aerogels provide a porous biopolymer framework for investigating how surface modification and functional fillers affect thermal response. Here, acid-hydrolyzed cellulose was assembled with a filler containing amine-functionalized UiO-66, chlorinated paraffin, amino-functionalized carbon nanotubes and an ammonium polyphosphate/aluminum hydroxide hybrid. Methyltrimethoxysilane and epichlorohydrin were used to modify the cellulose network. The resulting WPMCA exhibited an apparent endothermic enthalpy of 192.53 J/g near 152 °C and an equivalent thermal conductivity of 0.03-0.13 W/(m K) under 4-6 V heating. Its water contact angle was 146.24° at 16 s, corresponding to 97.8% of the value at 1 s. Relative to CA, WPMCA showed a lower reported maximum mass-loss rate and a higher residual mass. Microscopy, elemental mapping and Raman spectroscopy characterized the resulting residues, without establishing a continuous protective layer. Microstructure-based thermal calculations predicted delayed heat penetration under the specified model assumptions. WPMCA had a lower peak heat-release rate than PMCA but higher peak and total heat release than CA. The study identifies formulation-level relationships among cellulose-network modification, short-time wetting, apparent heat absorption and combustion behavior; reversible heat storage and practical durability remain unverified.",
       "jp_title": "Cellulose-network modification and MOF-containing filler assembly for thermal buffering and residue formation in aerogels."
+    },
+    {
+      "id": "43216881",
+      "title": "Reaction and Immobilization Mechanisms of Selenate in Phosphate-Based Geopolymer Wasteform Revealed Using High-Field Multinuclear MAS, MQMAS, HETCOR MAS, and In Situ Solid-State MAS NMR Spectroscopy.",
+      "abstract": "Phosphate-based geopolymer (PGP) wasteforms containing an amorphous aluminophosphate phase effectively immobilize radioactive anions like selenate. Because the immobilization mechanism of selenate and the framework alterations of the PGP are insufficiently understood, this study examined a PGP wasteform containing 10.0 wt% Se using high-field solid-state magic angle spinning nuclear magnetic resonance (MAS NMR) spectroscopy, diffuse reflectance infrared Fourier transform spectroscopy (DRIFTS), and X-ray photoelectron spectroscopy (XPS). Results showed that selenate does not significantly alter ",
+      "tags": [],
+      "date": "2026",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216881/",
+      "summary_jp": "Phosphate-based geopolymer (PGP) wasteforms containing an amorphous aluminophosphate phase effectively immobilize radioactive anions like selenate. Because the immobilization mechanism of selenate and the framework alterations of the PGP are insufficiently understood, this study examined a PGP wasteform containing 10.0 wt% Se using high-field solid-state magic angle spinning nuclear magnetic resonance (MAS NMR) spectroscopy, diffuse reflectance infrared Fourier transform spectroscopy (DRIFTS), and X-ray photoelectron spectroscopy (XPS). Results showed that selenate does not significantly alter ",
+      "jp_title": "Reaction and Immobilization Mechanisms of Selenate in Phosphate-Based Geopolymer Wasteform Revealed Using High-Field Multinuclear MAS, MQMAS, HETCOR MAS, and In Situ Solid-State MAS NMR Spectroscopy."
+    },
+    {
+      "id": "43216788",
+      "title": "Konjac Glucomannan/Gelatin coating with phosphorus-nitrogen synergism-med iated catalytic charring toward flame-retardant and smoke-suppressant rigid polyurethane foam.",
+      "abstract": "Rigid polyurethane foam (RPUF) is inherently limited by high flammability, intense heat release and substantial toxic smoke emission during combustion. Aiming at sustainable and eco-friendly flame-retardant systems, this work developed a bio-based intumescent flame-retardant coating on RPUF, with konjac glucomannan (KGM) as the carbon source, gelatin (Gel) as the blowing agent and film-forming stabilizer, and ammonium polyphosphate (APP) as the acid source and auxiliary blowing agent. After coating modification, the limiting oxygen index of RPUF rose from 19.7 vol% to above 60 vol% and the sample achieved UL-94 V-0 rating. The char residue yield at 800 °C increased by 136.7%, while the peak heat release rate, total smoke production and CO release rate were reduced by 65.7%, 42.4% and 58.2%, respectively. This facile surface coating strategy circumvents the mechanical property deterioration commonly observed in additive-type flame-retardant systems and effectively preserves the intrinsic thermal insulation and mechanical properties of the RPUF substrate, thereby offering novel insights into the development of eco-friendly flame-retardant building thermal insulation materials.",
+      "tags": [],
+      "date": "2026",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216788/",
+      "summary_jp": "Rigid polyurethane foam (RPUF) is inherently limited by high flammability, intense heat release and substantial toxic smoke emission during combustion. Aiming at sustainable and eco-friendly flame-retardant systems, this work developed a bio-based intumescent flame-retardant coating on RPUF, with konjac glucomannan (KGM) as the carbon source, gelatin (Gel) as the blowing agent and film-forming stabilizer, and ammonium polyphosphate (APP) as the acid source and auxiliary blowing agent. After coating modification, the limiting oxygen index of RPUF rose from 19.7 vol% to above 60 vol% and the sample achieved UL-94 V-0 rating. The char residue yield at 800 °C increased by 136.7%, while the peak heat release rate, total smoke production and CO release rate were reduced by 65.7%, 42.4% and 58.2%, respectively. This facile surface coating strategy circumvents the mechanical property deterioration commonly observed in additive-type flame-retardant systems and effectively preserves the intrinsic thermal insulation and mechanical properties of the RPUF substrate, thereby offering novel insights into the development of eco-friendly flame-retardant building thermal insulation materials.",
+      "jp_title": "Konjac Glucomannan/Gelatin coating with phosphorus-nitrogen synergism-med iated catalytic charring toward flame-retardant and smoke-suppressant rigid polyurethane foam."
+    },
+    {
+      "id": "43213516",
+      "title": "Can New Remineralizing Agents Serve as Fluoride Alternatives in Caries Prevention? A Scoping Review.",
+      "abstract": "Due to limitations of fluoride (F) treatment as a main caries preventive measure, it is important to consider the use of other dental caries preventive measures to reduce caries prevalence, especially in its early stages. Recently, new remineralizing agents appeared on the market, with their commercial availability in a variety of oral care products. The purposes include providing a scoping review that represents caries remineralizing efficacies of only commercially available products and their existing adverse effects (if it is presented) and ensuring that only evidence-based approved products are included. The following databases were used in searching scientific literature on 28 October 2024: PubMed, PubMed Advanced Search, MeSH database, and PubMed Clinical Queries. The study selection criteria were as follows: for laboratory, in vitro, and/or in situ-remineralization of enamel-scanning electron microscopy, spectroscopy, microhardness test, light microscopy, profilometry, transverse microhardness microradiography, integrated mineral loss, light microscopy, photothermal radiometry; if it was a randomized controlled trial-CONSORT protocol, ICDAS system (to detect dental caries), diagnostic additional devices; antibacterial ability-colony forming units, DNA-based sequencing, scanning electron microscopy, crystal violet staining, and confocal laser scanning microscopy. This review includes 98 papers: 14 of them describing the current status of caries patterns in the world, 60 studies (45 laboratory studies and 15 RCTs), and 24 systematic reviews were analyzed in order to detect whether new remineralizing agents can replace fluoride in further caries prevention. All reviewed new remineralization agents could be used without additives to treat early caries lesions, but the combination with F promotes better remineralization. Only HAP demonstrated its potential to serve as an alternative to fluoride in oral care products. However, further clinical studies are needed to prove its role in the remineralizing process of initial caries lesions. One also needs to ensure that both the clinical trials and in vitro lab studies use the best gold standards to validate any changes in the tooth structure, both remineralization and demineralization.",
+      "tags": [
+        "歯科"
+      ],
+      "date": "2025",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213516/",
+      "summary_jp": "Due to limitations of fluoride (F) treatment as a main caries preventive measure, it is important to consider the use of other dental caries preventive measures to reduce caries prevalence, especially in its early stages. Recently, new remineralizing agents appeared on the market, with their commercial availability in a variety of oral care products. The purposes include providing a scoping review that represents caries remineralizing efficacies of only commercially available products and their existing adverse effects (if it is presented) and ensuring that only evidence-based approved products are included. The following databases were used in searching scientific literature on 28 October 2024: PubMed, PubMed Advanced Search, MeSH database, and PubMed Clinical Queries. The study selection criteria were as follows: for laboratory, in vitro, and/or in situ-remineralization of enamel-scanning electron microscopy, spectroscopy, microhardness test, light microscopy, profilometry, transverse microhardness microradiography, integrated mineral loss, light microscopy, photothermal radiometry; if it was a randomized controlled trial-CONSORT protocol, ICDAS system (to detect dental caries), diagnostic additional devices; antibacterial ability-colony forming units, DNA-based sequencing, scanning electron microscopy, crystal violet staining, and confocal laser scanning microscopy. This review includes 98 papers: 14 of them describing the current status of caries patterns in the world, 60 studies (45 laboratory studies and 15 RCTs), and 24 systematic reviews were analyzed in order to detect whether new remineralizing agents can replace fluoride in further caries prevention. All reviewed new remineralization agents could be used without additives to treat early caries lesions, but the combination with F promotes better remineralization. Only HAP demonstrated its potential to serve as an alternative to fluoride in oral care products. However, further clinical studies are needed to prove its role in the remineralizing process of initial caries lesions. One also needs to ensure that both the clinical trials and in vitro lab studies use the best gold standards to validate any changes in the tooth structure, both remineralization and demineralization.",
+      "jp_title": "Can New Remineralizing Agents Serve as Fluoride Alternatives in Caries Prevention? A Scoping Review."
+    },
+    {
+      "id": "PMC13878407",
+      "title": "Salt stress in cyanobacteria and its relevance to energy management",
+      "abstract": "",
+      "tags": [],
+      "date": "2026",
+      "source": "PMC",
+      "url": "https://europepmc.org/article/PMC/PMC13878407",
+      "summary_jp": "",
+      "jp_title": "Salt stress in cyanobacteria and its relevance to energy management"
+    },
+    {
+      "id": "10.2210/pdb6pck/pdb",
+      "title": "Crystal structure of human diphosphoinositol polyphosphate phosphohydrolase 1 in complex with 1-IP7",
+      "abstract": "",
+      "tags": [],
+      "date": "2020",
+      "source": "Crossref",
+      "url": "https://doi.org/10.2210/pdb6pck/pdb",
+      "summary_jp": "",
+      "jp_title": "Crystal structure of human diphosphoinositol polyphosphate phosphohydrolase 1 in complex with 1-IP7"
     }
   ],
   "last_accuracy_boost": "2026-10-25 05:10:33",

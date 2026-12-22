@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-22",
   "pptx_path": "output/Monthly_Report.pptx",
   "total_pubmed_count": 19181,
   "official_stats": {
@@ -397514,6 +397514,28 @@
       "url": "https://doi.org/10.2210/pdb6pck/pdb",
       "summary_jp": "",
       "jp_title": "Crystal structure of human diphosphoinositol polyphosphate phosphohydrolase 1 in complex with 1-IP7"
+    },
+    {
+      "id": "10.1016/j.watres.2026.127580",
+      "title": "Sulfur-polyphosphate coupling in enhanced biological phosphorus removal: Mechanistic pathways and an evidence-tiered framework for identifying sulfur-associated polyphosphate-accumulating organisms",
+      "abstract": "",
+      "tags": [],
+      "date": "2026",
+      "source": "Crossref",
+      "url": "https://doi.org/10.1016/j.watres.2026.127580",
+      "summary_jp": "",
+      "jp_title": "Sulfur-polyphosphate coupling in enhanced biological phosphorus removal: Mechanistic pathways and an evidence-tiered framework for identifying sulfur-associated polyphosphate-accumulating organisms"
+    },
+    {
+      "id": "10.3410/f.717986703.793472262",
+      "title": "Faculty Opinions recommendation of Whole-genome analysis reveals that mutations in inositol polyphosphate phosphatase-like 1 cause opsismodysplasia.",
+      "abstract": "",
+      "tags": [],
+      "date": "2013",
+      "source": "Crossref",
+      "url": "https://doi.org/10.3410/f.717986703.793472262",
+      "summary_jp": "",
+      "jp_title": "Faculty Opinions recommendation of Whole-genome analysis reveals that mutations in inositol polyphosphate phosphatase-like 1 cause opsismodysplasia."
     }
   ],
   "last_accuracy_boost": "2026-10-25 05:10:33",

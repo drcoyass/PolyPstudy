@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-22",
   "pptx_path": "output/Monthly_Report.pptx",
-  "total_pubmed_count": 19181,
+  "total_pubmed_count": 19183,
   "official_stats": {
     "2011": 542,
     "2012": 517,
@@ -397536,6 +397536,28 @@
       "url": "https://doi.org/10.3410/f.717986703.793472262",
       "summary_jp": "",
       "jp_title": "Faculty Opinions recommendation of Whole-genome analysis reveals that mutations in inositol polyphosphate phosphatase-like 1 cause opsismodysplasia."
+    },
+    {
+      "id": "43223717",
+      "title": "Chemoproteomic Mapping of Polyphosphate-Sensitive Lysines in Human Cell Proteomes.",
+      "abstract": "Protein association with inorganic polyphosphate (polyP), including lysine polyphosphorylation, is an unusual regulatory mode, yet systematic residue-resolved approaches in mammalian proteomes are limited. We developed a competitive chemoproteomic strategy using a lysine-reactive probe, TMT-based quantification, and protein-abundance normalization to identify lysines whose reactivity changes upon polyP exposure in complex cell lysates. This identified 163 stringent polyP-sensitive sites across 106 proteins from HEK293T, HeLa, and HCT116. The proteins were enriched in nucleolar, RNA-associated, and chromatin processes. Sequence analysis revealed that polyP-sensitive lysine sites lack a consensus motif and show no simple relationship with global lysine content or net charge. However, polyP-sensitive sites were significantly enriched in local lysine density (23.31% vs 13.82%, p = 0.0018) and local lysine count independently predicted polyP sensitivity. Biochemical validation of candidates, including histone H1.4, confirmed the dataset's utility. This study establishes a residue-centric chemoproteomic framework and provides a site-resolved resource that expands the candidate landscape beyond previous sequence- and protein-level screening.",
+      "tags": [],
+      "date": "2026",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223717/",
+      "summary_jp": "Protein association with inorganic polyphosphate (polyP), including lysine polyphosphorylation, is an unusual regulatory mode, yet systematic residue-resolved approaches in mammalian proteomes are limited. We developed a competitive chemoproteomic strategy using a lysine-reactive probe, TMT-based quantification, and protein-abundance normalization to identify lysines whose reactivity changes upon polyP exposure in complex cell lysates. This identified 163 stringent polyP-sensitive sites across 106 proteins from HEK293T, HeLa, and HCT116. The proteins were enriched in nucleolar, RNA-associated, and chromatin processes. Sequence analysis revealed that polyP-sensitive lysine sites lack a consensus motif and show no simple relationship with global lysine content or net charge. However, polyP-sensitive sites were significantly enriched in local lysine density (23.31% vs 13.82%, p = 0.0018) and local lysine count independently predicted polyP sensitivity. Biochemical validation of candidates, including histone H1.4, confirmed the dataset's utility. This study establishes a residue-centric chemoproteomic framework and provides a site-resolved resource that expands the candidate landscape beyond previous sequence- and protein-level screening.",
+      "jp_title": "Chemoproteomic Mapping of Polyphosphate-Sensitive Lysines in Human Cell Proteomes."
+    },
+    {
+      "id": "43223043",
+      "title": "Valorization of waste paper and straw fibers: Organic-inorganic co-modified foams with good mechanical, hydrophobic, and flame-retardant properties.",
+      "abstract": "Upcycling waste paper and straw fibers into cellulose-based foams promotes resource valorization, yet hydrophilicity, flammability, and mechanical fragility limit their applications. By coupling alkyl ketene dimer (AKD) with ammonium polyphosphate (APP) and montmorillonite (MMT), we prepared multifunctional foams to balance these properties. AKD mitigates matrix hydrophilicity, while MMT alleviates the APP-induced deterioration of mechanical properties and hydrophobicity. The optimized foam (ACF-PM7.5) exhibited a low density (0.109 g/cm",
+      "tags": [],
+      "date": "2026",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223043/",
+      "summary_jp": "Upcycling waste paper and straw fibers into cellulose-based foams promotes resource valorization, yet hydrophilicity, flammability, and mechanical fragility limit their applications. By coupling alkyl ketene dimer (AKD) with ammonium polyphosphate (APP) and montmorillonite (MMT), we prepared multifunctional foams to balance these properties. AKD mitigates matrix hydrophilicity, while MMT alleviates the APP-induced deterioration of mechanical properties and hydrophobicity. The optimized foam (ACF-PM7.5) exhibited a low density (0.109 g/cm",
+      "jp_title": "Valorization of waste paper and straw fibers: Organic-inorganic co-modified foams with good mechanical, hydrophobic, and flame-retardant properties."
     }
   ],
   "last_accuracy_boost": "2026-10-25 05:10:33",

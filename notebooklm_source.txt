@@ -10309,7 +10309,7 @@ Transarterial radioembolization (TARE) is a highly effective treatment for unres
                     
                       ハロフェラックス火山
                     
-          、細菌のポリP合成遺伝子の相同体をコードするが、その異化作用に対応する遺伝子を欠いている。本研究では、それを示します。
+         、細菌のポリP合成遺伝子の相同体をコードするが、その異化作用に対応する遺伝子を欠いている。本研究では、それを示します。
                     
                       H. ボルカニイ
                     
@@ -285993,6 +285993,41 @@ A non-P2O5 process to prepare ammonium polyphosphate is studied in this paper, t
 
 ■ Original English Abstract:
  Mechanical properties and flame retardant property of the cured epoxy resins contained different content of hyperbranched polyphosphate ester(HPPE) were studyed. The results indicated that the tensile strength and the impact strength were inceased to11.26% and 306% respectively with HPPE loadings of 15%,besides the Oxygen Index(OI) value increased from 22 to 33 which shows a good flame retardant property was obtained.
+
+--------------------------------------------------
+
+■ 日本語タイトル: Supplementation and Encapsulation of PPK2 Enzymes in PURExpress Systems
+■ Original Title: Supplementation and Encapsulation of PPK2 Enzymes in PURExpress Systems
+■ 関連タグ: ミトコンドリア・代謝
+■ 著者: 
+■ 発行年: Unknown (Source: Crossref)
+■ 原著論文リンク(PDF/記事): https://doi.org/10.63765/vttj6349
+
+■ 日本語要約:
+
+                  Lipid encapsulation of PURExpress with
+                  PPK2
+                  creates a simple synthetic cell-like system. PURExpress provides the purified machinery for transcription and translation, while lipid vesicles act as a membrane-bound compartment similar to a cell.
+                  PPK2
+                  is added with polyphosphate to regenerate ATP/NTPs, replacing or supplementing the usual energy system. This helps test whether a polyP-powered energy pathway can support protein expression inside vesicles. Expression is measured with the fluorescent reporter
+                  sfGFP
+                  . Bright vesicles suggest successful encapsulation and energy regeneration, while dim vesicles may indicate poor encapsulation, low DNA/protein machinery capture, Mg²⁺ imbalance, or weak
+                  PPK2
+                  activity.
+                
+
+■ Original English Abstract:
+
+                  Lipid encapsulation of PURExpress with
+                  PPK2
+                  creates a simple synthetic cell-like system. PURExpress provides the purified machinery for transcription and translation, while lipid vesicles act as a membrane-bound compartment similar to a cell.
+                  PPK2
+                  is added with polyphosphate to regenerate ATP/NTPs, replacing or supplementing the usual energy system. This helps test whether a polyP-powered energy pathway can support protein expression inside vesicles. Expression is measured with the fluorescent reporter
+                  sfGFP
+                  . Bright vesicles suggest successful encapsulation and energy regeneration, while dim vesicles may indicate poor encapsulation, low DNA/protein machinery capture, Mg²⁺ imbalance, or weak
+                  PPK2
+                  activity.
+                
 
 --------------------------------------------------
 

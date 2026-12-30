@@ -10309,7 +10309,7 @@ Transarterial radioembolization (TARE) is a highly effective treatment for unres
                     
                       ハロフェラックス火山
                     
-         、細菌のポリP合成遺伝子の相同体をコードするが、その異化作用に対応する遺伝子を欠いている。本研究では、それを示します。
+        、細菌のポリP合成遺伝子の相同体をコードするが、その異化作用に対応する遺伝子を欠いている。本研究では、それを示します。
                     
                       H. ボルカニイ
                     
@@ -10358,6 +10358,20 @@ ABSTRACT
 
 ■ Original English Abstract:
 In this paper, a new flame retardant synergist PSil-CS was successfully synthesized, which was combined with flame retardant ammonium polyphosphate (APP) to flame retardant Unsaturated polyester resin (UPR) composites. When the weight ratio of APP: PSil-CS is 30:1 and 15:1, the UL 94 V-0 level can be achieved. When the weight ratio of APP: PSil-CS is 15:1, the UPR showed a good flame retardant promotion effect, the LOI value was up to 35.1 %, the peak heat release rate (pk-HRR) was 70.45 % lower than that of pure UPR sample, and 30.4 % lower than that of UPR/APP-16 % sample. Under the premise that the total amount of flame retardants is unchanged, although the total amount of phosphorus is reduced by replacing APP with PSil-CS, it is found in TGIR test that the addition of PSil-CS can promote the flame retarding effect of phosphorus by generating more PO· and PO2· free radicals. These free radicals can capture the free radicals released by the UPR matrix during the combustion process, thus interrupting the chain reaction of the combustion of UPR composites and reducing the combustion intensity of the composites. Adding PSil-CS can promote the carbonization of the UPR matrix and increase the utilization efficiency of the P element. The silicon element can also form a silicon-containing protective layer on the surface to improve the thermal stability of the surface char layer. At the same time, the addition of phosphosilane-modified PSil-CS can effectively improve the bending strength of the composites.
+
+--------------------------------------------------
+
+■ 日本語タイトル: A locally sourced carboxymethyl-starch composite drilling fluid for Tithonian salt–anhydrite intervals of the Amu Darya Basin: laboratory optimisation and field application in the Bukhara–Khiva region, Uzbekistan
+■ Original Title: A locally sourced carboxymethyl-starch composite drilling fluid for Tithonian salt–anhydrite intervals of the Amu Darya Basin: laboratory optimisation and field application in the Bukhara–Khiva region, Uzbekistan
+■ 著者: 
+■ 発行年: 2026 (Source: PPR)
+■ 原著論文リンク(PDF/記事): https://doi.org/10.21203/rs.3.rs-12044843/v1
+
+■ 日本語要約:
+Abstract    The Upper Jurassic (Tithonian) salt–anhydrite complex of the Amu Darya Basin is the most troublesome interval drilled in Uzbekistan: halite creep, anhydrite swelling, brine influx and dispersion of the overlying clays repeatedly immobilise the drill string. A cause-based classification of 55 drilling incidents recorded by the national operator in 2018 showed that 33 (60%) originated from wellbore instability or drilling-fluid properties and accounted for 9388 of 13 209 lost rig hours (71%). A starch-based composite (SBC) reagent was synthesised by carboxymethylation of local maize and rice starch and compounded with polyacrylamide, a polyphosphate stabiliser and a flocculant. FTIR confirmed carboxylate formation (bands at 1600 and 1400 cm  −1  ), and thermogravimetry placed the main decomposition stage at 350–393 °C. Four formulations were compared in a mineralised water-based mud. Increasing the SBC dose from 1 to 30 kg/m  3  reduced the API filtrate from 35 to 6 mL/30 min and the filter-cake thickness from 5.0 to 1.0 mm at a funnel viscosity of 57–65 s. After ageing at 85 °C the filtrate of SBC-bearing muds fell to 5.5–6.0 mL/30 min, whereas the untreated mud deteriorated to 10.0 mL/30 min. Volumetric swelling of salt-interval cuttings after 72 h was ≈40% of that in water, and 0.5–4.0 wt% Al  2  O  3  lowered the filter-cake friction coefficient from 0.30 to 0.10. The selected formulation was applied in three wells without stuck-pipe events, met all design specifications and can replace ≈117 t of imported polymers per exploration well.  
+
+■ Original English Abstract:
+<title>Abstract</title>  <p>  The Upper Jurassic (Tithonian) salt–anhydrite complex of the Amu Darya Basin is the most troublesome interval drilled in Uzbekistan: halite creep, anhydrite swelling, brine influx and dispersion of the overlying clays repeatedly immobilise the drill string. A cause-based classification of 55 drilling incidents recorded by the national operator in 2018 showed that 33 (60%) originated from wellbore instability or drilling-fluid properties and accounted for 9388 of 13 209 lost rig hours (71%). A starch-based composite (SBC) reagent was synthesised by carboxymethylation of local maize and rice starch and compounded with polyacrylamide, a polyphosphate stabiliser and a flocculant. FTIR confirmed carboxylate formation (bands at 1600 and 1400 cm  <sup>−1</sup>  ), and thermogravimetry placed the main decomposition stage at 350–393 °C. Four formulations were compared in a mineralised water-based mud. Increasing the SBC dose from 1 to 30 kg/m  <sup>3</sup>  reduced the API filtrate from 35 to 6 mL/30 min and the filter-cake thickness from 5.0 to 1.0 mm at a funnel viscosity of 57–65 s. After ageing at 85 °C the filtrate of SBC-bearing muds fell to 5.5–6.0 mL/30 min, whereas the untreated mud deteriorated to 10.0 mL/30 min. Volumetric swelling of salt-interval cuttings after 72 h was ≈40% of that in water, and 0.5–4.0 wt% Al  <sub>2</sub>  O  <sub>3</sub>  lowered the filter-cake friction coefficient from 0.30 to 0.10. The selected formulation was applied in three wells without stuck-pipe events, met all design specifications and can replace ≈117 t of imported polymers per exploration well.  </p>
 
 --------------------------------------------------
 
@@ -10457,6 +10471,34 @@ In this paper, a new flame retardant synergist PSil-CS was successfully synthesi
 
 ■ Original English Abstract:
 Phycocyanin (PC) is the principal natural blue pigment used in functional beverages, but it rapidly loses color and aggregates under acidic conditions (pH ≈ 3). Experimental screening of stabilizers is costly and combinatorially intractable. Here we develop a chemoinformatics framework — descriptor-based QSPR, a chemistry-prior heuristic, and virtual screening — that learns from three rounds of commissioned screening (48 compounds, 6% hit rate) to predict stabilizer efficacy directly from molecular structure. In this genuinely small-data regime (3 positives), a LightGBM classifier built from 10 RDKit descriptors and 11 domain-expert charge/polymer features attained a leave-one-out AUC of 0.73, only marginally above a single-feature charge-density baseline (AUC 0.67); LOO sensitivity was 1/3 at threshold 0.5. A complementary chemistry-prior heuristic encoding anion-type priors substantially outperformed both, reaching AUC 0.95, indicating that explicit chemical knowledge captures information that descriptor-based ML cannot readily recover at this dataset size. SHAP analysis of the QSPR identified effective negative-charge density per unit, log molecular weight, polyphosphate identity, and functional-group density as the dominant features (jointly ≈97% of mean |SHAP|), recovering the electrostatic-complexation mechanism without it being supplied as a prior. Virtual screening of 30 generally recognized as safe (GRAS) food additives nominated the pyrophosphate family — led by sodium pyrophosphate decahydrate and sodium hexametaphosphate (SHMP), both at P ≈ 0.99 — and the heuristic additionally flagged sodium phytate (IP□), which the descriptor model under-ranked at P = 0.045. Experimental validation at pH 3 and 46 °C for 7 days confirmed SHMP 2:1 (78.1 ± 11.3% color retention), TSPP 2:1 (54.1 ± 10.6%) and IP□ 1:1 (52.7 ± 9.0%), while a ternary IP□ + STPP combination reached 83.8 ± 11.9%, surpassing all single-component formulations. ζ-Potential measurements indicated a predominantly electrostatic origin for the protection (Pearson r = −0.82 between ζ and CR□ □ □; n = 24; p = 1 × 10□ □). The framework, dataset and code are released to accelerate stabilizer discovery for other acid-sensitive food colorants and to provide a candid small-data benchmark.
+
+--------------------------------------------------
+
+■ 日本語タイトル: Combined Metagenomic and Transcriptomic Analyses Reveal the Pathogenic Mechanisms of Pseudodiploöspora longispora Causing White Mold Disease in Morchella esculenta
+■ Original Title: Combined Metagenomic and Transcriptomic Analyses Reveal the Pathogenic Mechanisms of Pseudodiploöspora longispora Causing White Mold Disease in Morchella esculenta
+■ 著者: 
+■ 発行年: 2026 (Source: PMC)
+■ 原著論文リンク(PDF/記事): https://europepmc.org/article/PMC/PMC13908333
+
+■ 日本語要約:
+(日本語要約なし)
+
+■ Original English Abstract:
+(No abstract available)
+
+--------------------------------------------------
+
+■ 日本語タイトル: Comparative Genomics of a Root- and Soil-Associated Pantoea clade: Phosphorus Mobilization and Homeostasis Pathways
+■ Original Title: Comparative Genomics of a Root- and Soil-Associated Pantoea clade: Phosphorus Mobilization and Homeostasis Pathways
+■ 著者: 
+■ 発行年: 2026 (Source: PMC)
+■ 原著論文リンク(PDF/記事): https://europepmc.org/article/PMC/PMC13908379
+
+■ 日本語要約:
+(日本語要約なし)
+
+■ Original English Abstract:
+(No abstract available)
 
 --------------------------------------------------
 
@@ -11650,6 +11692,20 @@ Abstract    As a pioneer species in intertidal saline-alkali ecosystems,  Suaeda
 
 ■ Original English Abstract:
 The Chinese Baijiu industry produces over one billion tons of distiller’s dried grains with solubles (DDGS) annually, posing a significant environmental challenge. Traditional methods of utilization are hindered by numerous limitations, including insufficient treatment, low-value processing, and high energy consumption. In this study, ammonium polyphosphate (APP), an inorganic adhesive, was employed to bond DDGS for its materialization. APP self-condensed to intensify its van der Waals force attraction to DDGS—eschewing any chemical reaction with DDGS, resulting in the formation of DB-APP4, which exhibits optimal mechanical properties unaffected by variations in DDGS reactivity. With a modulus of rupture of 12.48 MPa, a modulus of elasticity of 2221.65 MPa, an internal bond strength of 0.56 MPa, and a thickness swelling rate of 5.53 %, DB-APP4 satisfies the fundamental performance criteria for particleboard as outlined in ISO 16978:2003. Furthermore, owing to APP’s ability to catalyze the formation of a protective carbon layer on the material surface while preserving the high porosity characteristic of biomass, the flame retardancy of DB-APP4 has reached Class B₁. This study not only addresses the challenge of effectively repurposing DDGS but also provides a pioneering and practical approach for the industrial application of DDGS-based particleboards.
+
+--------------------------------------------------
+
+■ 日本語タイトル: Synergistic Removal of Nitrogen and Phosphorus by a Denitrifying Phosphorus-Accumulating Bacterium Pseudomonas kielensis B5-2 at Low Temperature
+■ Original Title: Synergistic Removal of Nitrogen and Phosphorus by a Denitrifying Phosphorus-Accumulating Bacterium Pseudomonas kielensis B5-2 at Low Temperature
+■ 著者: 
+■ 発行年: 2026 (Source: PMC)
+■ 原著論文リンク(PDF/記事): https://europepmc.org/article/PMC/PMC13908321
+
+■ 日本語要約:
+(日本語要約なし)
+
+■ Original English Abstract:
+(No abstract available)
 
 --------------------------------------------------
 

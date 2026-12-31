@@ -4715,6 +4715,20 @@ The study successfully synthesized a novel dual-mode probe, Zn(NBD-BPHA)I
 
 --------------------------------------------------
 
+■ 日本語タイトル: Functionally augmented iron-carbon biofilters for effective remediation of co-contaminated groundwater: Synergistic pollutant removal and N₂O emission mitigation.
+■ Original Title: Functionally augmented iron-carbon biofilters for effective remediation of co-contaminated groundwater: Synergistic pollutant removal and N₂O emission mitigation.
+■ 著者: 
+■ 発行年: 2026 (Source: PubMed)
+■ 原著論文リンク(PDF/記事): https://pubmed.ncbi.nlm.nih.gov/43258476/
+
+■ 日本語要約:
+Remediation of groundwater contaminated by nutrient and heavy metal using iron-carbon biofilters (Fe-C BFs) are severely bottlenecked by carbon deficiency, causing iron passivation, incomplete denitrification, and high greenhouse gas emissions. This study developed an augmented Fe-C BF amending walnut shells as a solid slow-release carbon source and biocarrier (W-Fe-C), further coupling with intermittent aeration (AW-Fe-C) or inoculation of denitrifying polyphosphate-accumulating organism (Pseudomonas sp. DWP1, DW-Fe-C) to remediate co-contaminated groundwater. The results showed that walnut shell supplementation substantially elevated removal efficiencies of NO
+
+■ Original English Abstract:
+Remediation of groundwater contaminated by nutrient and heavy metal using iron-carbon biofilters (Fe-C BFs) are severely bottlenecked by carbon deficiency, causing iron passivation, incomplete denitrification, and high greenhouse gas emissions. This study developed an augmented Fe-C BF amending walnut shells as a solid slow-release carbon source and biocarrier (W-Fe-C), further coupling with intermittent aeration (AW-Fe-C) or inoculation of denitrifying polyphosphate-accumulating organism (Pseudomonas sp. DWP1, DW-Fe-C) to remediate co-contaminated groundwater. The results showed that walnut shell supplementation substantially elevated removal efficiencies of NO
+
+--------------------------------------------------
+
 ■ 日本語タイトル: A Novel Low-Volume Hemolymph Drop Assay for Quantitative Analysis of
 ■ Original Title: A Novel Low-Volume Hemolymph Drop Assay for Quantitative Analysis of
 ■ 関連タグ: 創傷治癒
@@ -10309,7 +10323,7 @@ Transarterial radioembolization (TARE) is a highly effective treatment for unres
                     
                       ハロフェラックス火山
                     
-        、細菌のポリP合成遺伝子の相同体をコードするが、その異化作用に対応する遺伝子を欠いている。本研究では、それを示します。
+       、細菌のポリP合成遺伝子の相同体をコードするが、その異化作用に対応する遺伝子を欠いている。本研究では、それを示します。
                     
                       H. ボルカニイ
                     

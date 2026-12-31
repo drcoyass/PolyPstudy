@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-31",
   "pptx_path": "output/Monthly_Report.pptx",
-  "total_pubmed_count": 19191,
+  "total_pubmed_count": 19192,
   "official_stats": {
     "2011": 542,
     "2012": 517,
@@ -398529,6 +398529,17 @@
       "is_hidden": false,
       "relevance_score": 0,
       "is_dental": false
+    },
+    {
+      "id": "43181083",
+      "title": "Unmasking hereditary transthyretin cardiac amyloidosis: The pivotal role of ",
+      "abstract": "Hereditary transthyretin amyloidosis (hATTR) is a progressive multisystem disorder associated with peripheral neuropathy and cardiac involvement. We present a case of genetically confirmed hereditary transthyretin cardiac amyloidosis in a 49-year-old Bulgarian male presenting with progressive sensorimotor polyneuropathy, autonomic dysfunction, weight loss and suspected infiltrative cardiomyopathy. Whole-body planar scintigraphy performed 3 hours after administration of 370MBq technetium-99m-pyrophosphate (",
+      "tags": [],
+      "date": "2026",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181083/",
+      "summary_jp": "Hereditary transthyretin amyloidosis (hATTR) is a progressive multisystem disorder associated with peripheral neuropathy and cardiac involvement. We present a case of genetically confirmed hereditary transthyretin cardiac amyloidosis in a 49-year-old Bulgarian male presenting with progressive sensorimotor polyneuropathy, autonomic dysfunction, weight loss and suspected infiltrative cardiomyopathy. Whole-body planar scintigraphy performed 3 hours after administration of 370MBq technetium-99m-pyrophosphate (",
+      "jp_title": "Unmasking hereditary transthyretin cardiac amyloidosis: The pivotal role of "
     }
   ],
   "last_accuracy_boost": "2026-12-31 06:52:33",

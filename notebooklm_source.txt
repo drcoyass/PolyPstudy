@@ -4930,6 +4930,20 @@ Bifunctional glutathione synthetase (GshF) comprises two distinct catalytic doma
 
 --------------------------------------------------
 
+■ 日本語タイトル: Unmasking hereditary transthyretin cardiac amyloidosis: The pivotal role of
+■ Original Title: Unmasking hereditary transthyretin cardiac amyloidosis: The pivotal role of
+■ 著者: 
+■ 発行年: 2026 (Source: PubMed)
+■ 原著論文リンク(PDF/記事): https://pubmed.ncbi.nlm.nih.gov/43181083/
+
+■ 日本語要約:
+Hereditary transthyretin amyloidosis (hATTR) is a progressive multisystem disorder associated with peripheral neuropathy and cardiac involvement. We present a case of genetically confirmed hereditary transthyretin cardiac amyloidosis in a 49-year-old Bulgarian male presenting with progressive sensorimotor polyneuropathy, autonomic dysfunction, weight loss and suspected infiltrative cardiomyopathy. Whole-body planar scintigraphy performed 3 hours after administration of 370MBq technetium-99m-pyrophosphate (
+
+■ Original English Abstract:
+Hereditary transthyretin amyloidosis (hATTR) is a progressive multisystem disorder associated with peripheral neuropathy and cardiac involvement. We present a case of genetically confirmed hereditary transthyretin cardiac amyloidosis in a 49-year-old Bulgarian male presenting with progressive sensorimotor polyneuropathy, autonomic dysfunction, weight loss and suspected infiltrative cardiomyopathy. Whole-body planar scintigraphy performed 3 hours after administration of 370MBq technetium-99m-pyrophosphate (
+
+--------------------------------------------------
+
 ■ 日本語タイトル: Integrative Transcriptomic and Widely Targeted Metabolomic Analysis of Drought Responses and Candidate Genes in Potato Cultivar 'Shepody'.
 ■ Original Title: Integrative Transcriptomic and Widely Targeted Metabolomic Analysis of Drought Responses and Candidate Genes in Potato Cultivar 'Shepody'.
 ■ 著者: 
@@ -10323,7 +10337,7 @@ Transarterial radioembolization (TARE) is a highly effective treatment for unres
                     
                       ハロフェラックス火山
                     
-       、細菌のポリP合成遺伝子の相同体をコードするが、その異化作用に対応する遺伝子を欠いている。本研究では、それを示します。
+      、細菌のポリP合成遺伝子の相同体をコードするが、その異化作用に対応する遺伝子を欠いている。本研究では、それを示します。
                     
                       H. ボルカニイ
                     
